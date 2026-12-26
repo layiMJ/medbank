@@ -1085,6 +1085,9 @@ kbd { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; backg
     [7000, 'Professor']
   ];
 
+  const CQ = C.map(() => []);
+  Q.forEach(q => { CQ[T[q.ti].c].push(q); });
+
   const CATR = [
     [
       ['CLI 430 Assessment I', /cli 430/],
